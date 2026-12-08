@@ -2,6 +2,8 @@
 
 **From contract to cash, without getting stiffed.**
 
+Built by [@Radioactive012](https://github.com/Radioactive012) and [@avirupmac7-blip](https://github.com/avirupmac7-blip).
+
 MilestonePay is an AI agent that protects a freelancer's money at every step of a project.
 The AI reads contracts and client messages and proposes what to do. Our code moves the money
 through PayPal, and the freelancer approves every step that costs or collects money.
